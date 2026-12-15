@@ -43,7 +43,7 @@ Brockingo's lesson summaries are written in original words for learning purposes
 ## 🚀 شروع یادگیری
 
 - 🌐 **نسخهٔ وب:** [https://brockingo.github.io/](https://brockingo.github.io/)
-- 📱 **فایل اندروید (نسخهٔ ۱٫۰٫۰):** [دانلود brockingo-v1.0.1.apk](https://github.com/brockingo/brockingo.github.io/releases/download/v1.0.1/brockingo-v1.0.1.apk)
+- 📱 **فایل اندروید (نسخهٔ ۱٫۰٫۱):** [دانلود brockingo-v1.0.1.apk](https://github.com/brockingo/brockingo.github.io/releases/download/v1.0.1/brockingo-v1.0.1.apk)
 - 📦 **همهٔ نسخه‌ها:** [صفحهٔ انتشارها](https://github.com/brockingo/brockingo.github.io/releases)
 
 > برای شروع نیازی به ساخت حساب نیست؛ نسخهٔ وب را باز کنید و به‌صورت مهمان در حالت نمایشی ادامه دهید.
